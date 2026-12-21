@@ -26,7 +26,7 @@
   "devDependencies": {
     "@parkease/config": "workspace:*",
     "@parkease/testing": "workspace:*",
-    "tsx": "4.23.15",
+    "tsx": "4.23.16",
     "vitest": "3.2.7"
   }
 }
